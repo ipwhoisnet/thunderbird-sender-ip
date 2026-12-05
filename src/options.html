@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>IPWHOIS.net Sender IP options</title>
+<style>
+body { font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 560px; margin: 16px; color: #0a0a0a; }
+label { display: block; margin: 14px 0 4px; font-weight: 500; }
+input[type=password] { width: 100%; box-sizing: border-box; padding: 7px 10px; border: 1px solid #ccd; border-radius: 8px; font: inherit; }
+.check { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; }
+.check input { margin-top: 4px; }
+p { color: #6b7078; margin: 4px 0 0; font-size: 13px; }
+button { margin-top: 16px; padding: 8px 18px; border: 0; border-radius: 999px; background: #0a0a0a; color: #fff; font: inherit; cursor: pointer; }
+#saved { margin-left: 10px; color: #0f7a3d; }
+</style>
+</head>
+<body>
+<label class="check"><input type="checkbox" id="autoCheck"> <span>Check every message I open and mark the button with a red "!" when the sender IP is on the IPWHOIS.net blacklist</span></label>
+<p>Off by default. When it is on, the sender IP of each message you open is sent to ipwhois.net. Nothing else from the message is sent.</p>
+<label for="apiKey">API key (optional)</label>
+<input type="password" id="apiKey" autocomplete="off" spellcheck="false">
+<p>Without a key you get 200 free lookups a day. A free key from <a href="https://ipwhois.net/account/api" target="_blank" rel="noopener">ipwhois.net/account/api</a> gives 1,000.</p>
+<button id="save">Save</button><span id="saved"></span>
+<script src="options.js"></script>
+</body>
+</html>

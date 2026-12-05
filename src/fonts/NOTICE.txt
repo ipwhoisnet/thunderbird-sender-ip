@@ -1,0 +1,3 @@
+Geist and Geist Mono, copyright Vercel, licensed under the SIL Open Font License 1.1.
+https://github.com/vercel/geist-font
+The files are the latin subsets served by ipwhois.net (static/fonts/).
